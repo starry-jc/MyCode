@@ -7,6 +7,8 @@ public class ex122 {
         System.out.println("Thank you for visiting us. What is your name?");
         String name = in.nextLine();
         System.out.println("Welcome, " + name);
+
+        in.close();
     }
 }
 
