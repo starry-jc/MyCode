@@ -14,3 +14,9 @@ class ex11a {
             // can be used when running java from a cmd line
     }
 }
+
+// Video: "Command-Line Arguments"
+// Steps to run java file in cmd
+    // 1. Click "Terminal"
+    // 2. Type "javac [file name].java" to compile the file
+    // 3. Type "java [file name]" to run the code
