@@ -1,3 +1,5 @@
+// Video: "Import and Use the Scanner Class"
+
 import java.util.Scanner;
 
 public class ex122 {
@@ -12,6 +14,5 @@ public class ex122 {
     }
 }
 
-// Video: "Import and Use the Scanner Class"
 // The right-click "Run Code" method won't work with inputs
 // Must use terminal

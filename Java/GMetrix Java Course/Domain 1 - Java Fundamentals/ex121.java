@@ -1,3 +1,5 @@
+// Video: "Print Statements"
+
 public class ex121 {
     public static void main (String args[]) {
         // out is short for "output"
