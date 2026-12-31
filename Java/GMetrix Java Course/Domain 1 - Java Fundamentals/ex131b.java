@@ -1,6 +1,7 @@
+// Video: "Variables in Methods"
+
 public class ex131b {
     public static void main(String args[]) {
-        // Video: "Variables in Methods"
         // Rule of thumb: "A variable by default is only visible
         //   within the block of code it was declared in."
         // location was declared in the method, so we can use it in the method
